@@ -62,9 +62,4 @@ Returns:
     }
   ]
 }
- Developer Notes
-Color palette logic is written in the UsersController
-
-Product filtering is done via ActiveRecord queries
-
-React page /palette fetches recommendations and displays product cards
+ 
